@@ -8,7 +8,7 @@ A beginner Python project that generates a random password based on a user-selec
 - Validates user input to ensure a numeric length
 - Built using Python's `random` and `string` modules
 
-## What I Practiced
+## Concepts Practiced
 - Functions
 - Input validation with loops
 - For loops and `range()`
